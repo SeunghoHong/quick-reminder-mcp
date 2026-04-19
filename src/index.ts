@@ -18,13 +18,13 @@ const AddReminderInput = z.object({
     .string()
     .optional()
     .describe("마감 일시 (ISO8601, 예: 2026-04-20T10:00:00+09:00)"),
-  list: z.string().optional().describe("리마인더 리스트 이름 (기본: 할 일)"),
+  list: z.string().optional().describe("리마인더 리스트 이름 (기본: Work)"),
   notes: z.string().optional().describe("메모"),
 });
 
 type AddReminderInput = z.infer<typeof AddReminderInput>;
 
-const DEFAULT_LIST = "할 일";
+const DEFAULT_LIST = "Work";
 
 const dateFormatter = new Intl.DateTimeFormat("ko-KR", {
   month: "numeric",

@@ -51,7 +51,7 @@ npm run build
 |---|---|---|---|
 | `title` | string | ✅ | 할 일 제목 |
 | `due_date` | string (ISO8601) | — | 마감 일시 (예: `2026-04-20T10:00:00+09:00`) |
-| `list` | string | — | 리스트 이름 (기본값: `할 일`) |
+| `list` | string | — | 리스트 이름 (기본값: `Work`) |
 | `notes` | string | — | 메모 |
 
 **응답 예시**
